@@ -85,7 +85,25 @@ schedule BCS5A {
 | [`src/Form1.cs`](src/Form1.cs) | User interface | The compiler IDE logic |
 | [`src/Program.cs`](src/Program.cs) | Entry point | Starts the application |
 
-> The Visual Studio solution files and the generated Windows Forms layout file (`Form1.Designer.cs`) are not included in this folder yet.
+| [`src/Form1.Designer.cs`](src/Form1.Designer.cs) | User interface | Windows Forms layout of the IDE |
+| [`src/Samples/`](src/Samples) | Examples | `fall2026.sl` (a correct timetable) and `errors.sl` (mistakes on purpose) |
+
+## 🚀 How to run
+**Requirements:** Windows, [Visual Studio 2026](https://visualstudio.microsoft.com/) (or the .NET 10 SDK)
+
+1. Download or clone this repository:
+   ```bash
+   git clone https://github.com/Aishamunirweb-art/Academic-Portfolio.git
+   ```
+2. Open `projects/SchedLang/SchedLang.slnx` in Visual Studio.
+3. Press **Ctrl+F5** (Start Without Debugging). The IDE opens with the sample timetable.
+4. Click **Compile** to run all four phases, **Error demo** to see error detection, or **Tests → Run all tests** to run the 27 automated tests.
+
+Or from the command line:
+```bash
+cd Academic-Portfolio/projects/SchedLang
+dotnet run --project src/SchedLang.csproj
+```
 
 ## 🛠️ Tech stack
 C# · .NET 10 · Windows Forms · Visual Studio 2026
