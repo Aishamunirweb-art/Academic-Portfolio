@@ -21,7 +21,7 @@ Millions of people in Pakistan write online in **Roman Urdu** (Urdu written in t
 
 | Folder | Contents |
 |---|---|
-| [`research/roman-urdu-sentiment`](research/roman-urdu-sentiment) | Research project: comparing classical ML, a fine-tuned multilingual transformer and LLM prompting for Roman Urdu sentiment analysis |
+| [`research/roman-urdu-sentiment`](research/roman-urdu-sentiment) | Research project (experiments complete): comparing classical ML, a fine-tuned multilingual transformer and LLM prompting for Roman Urdu sentiment analysis |
 | [`projects/SchedLang`](projects/SchedLang) | A domain-specific language and four-phase compiler for university timetables (C#) |
 | [`projects/BidStream`](projects/BidStream) | Final Year Project: a real-time online auction platform (MERN, Socket.IO) |
 | [`CV`](CV) | My latest CV |
@@ -38,7 +38,9 @@ Millions of people in Pakistan write online in **Roman Urdu** (Urdu written in t
 | Fine-tuned transformer | XLM-RoBERTa |
 | LLM prompting | Zero-shot and few-shot prompting |
 
-➡️ [Project details](research/roman-urdu-sentiment)
+**Key result:** a prompted LLM with no task-specific training (Gemini 3.5 Flash-Lite) reached **90.8% accuracy**, beating a fine-tuned XLM-RoBERTa (83.0%) by about 8 points on the same test reviews (McNemar p = 0.0001). The fine-tuned transformer was not significantly better than a character n-gram baseline. Possible data contamination is discussed as the main limitation.
+
+➡️ [Full results, significance tests and limitations](research/roman-urdu-sentiment)
 
 ---
 
